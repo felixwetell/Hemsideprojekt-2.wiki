@@ -1,4 +1,4 @@
-# Ystad Friskola 
+# Företaget
 
 Namnet på skolan som jag har valt är Ystad Friskola, ett högstadie i en liten tyst stad med några tusen invånare. 
 
