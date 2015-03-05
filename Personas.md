@@ -12,6 +12,8 @@ Eftersom att hon är 57 år så planerar hon även att flytta till Spanien när 
 
 ## Persona 3
 
+Carin, 45 år. Sedan sex år tillbaka så blev Carin och hennes sambo tillsammans och endast ett år sedan de flyttade ihop. Carins sambo hade sedan innan två döttrar, Vera och Anna. Det är bara Vera som går på Ystad Friskola och hon går inriktning innebandy. Sedan tidigare har Carin varit ett innebandy fan och följt svenska innebandy ligan konstant. Detta gör att hon stöttar Vera och är väldigt insatt i hennes skolgång och hennes sport. Glad, ansvarsfull och insatt beskrivs Carin oftast. 
+
 ## Persona 4
 
 ## Persona 5
