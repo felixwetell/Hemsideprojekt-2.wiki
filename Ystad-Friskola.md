@@ -7,7 +7,7 @@ I den lilla tysta kommunen Ystad i Skåne ligger en friskola som använder sig a
 ## Målgrupper
 Personerna som ska använda webbsidan.
 
-* ### De målgrupper till min webbsida som jag har funnit är:
+### De målgrupper till min webbsida som jag har funnit är:
 * Föräldrar till elever på skolan
 * Elever på skolan
 * Blivande elever
