@@ -16,4 +16,9 @@ Carin, 45 år. Sedan sex år tillbaka så blev Carin och hennes sambo tillsamman
 
 ## Persona 4
 
+Bert är förälder till ett barn som vill börja gå på Ystad Friskola. Med sina 30 år är Bert en ung fader till sina 2 barn. Till vardags är Bert webbserver programmerare och på sin fritid så gillar han att åka motorcykel. Tack vare det stora intresset att åka motorcyklar träffade han sin blivande fru Gunilla på en Europa tour med den lokala MC klubben. 
+
+Bert drömmer om att resa till USA och åka från kust till kust med sin blivande fru. Men det är en dröm som vänta då barnen är för små för att flytta hemifrån. 
+
 ## Persona 5
+
