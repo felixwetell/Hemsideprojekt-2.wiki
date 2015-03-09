@@ -22,3 +22,6 @@ Bert drömmer om att resa till USA och åka från kust till kust med sin blivand
 
 ## Persona 5
 
+Roger, son till Bert vill bli en av de flera hundra elever på Ystad Friskola. Utanför skolan spelar Roger innebandy i Ystad Rockets 03:or. Roger har bara spelat innebandy i två år men är en av lagets toppspelare, till och med en av de bästa i hela Skåne. Så för att satsa på sin innebandy karriär så vill Roger börja på Ystad Friskola, med inriktning innebandy. Roger gillar även att programmera då hans far är webbserver programmerare. De kompisar som Roger har säger att han är tankspridd och alltid glad. 
+
+Även fast det går så bra inom innebandyn vill Roger bli webbserver programmerare och innebandy spelar, ett val som han måste göra senare i livet så han försöker att inte tänka på det. 
