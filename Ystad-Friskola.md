@@ -21,5 +21,5 @@ Här skriver jag upp vilka mål med webbsidan de olika målgrupperna har.
 * Kolla matsedel för olika veckor 
 * Läsa om skolan 
 * Hitta till skolan
-* Hitta information om lärare (tex mail eller jobbnummer)
+* Hitta information om lärare och andra som jobbar på skolan (tex mail eller jobbnummer)
 * Kolla studiedagar, lov och specialdagar
