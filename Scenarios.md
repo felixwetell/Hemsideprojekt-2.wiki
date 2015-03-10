@@ -12,7 +12,8 @@ Carin som är så insatt i hennes dotters skolgång och träning vill gärna vet
 
 ### Scenarios 4
 
-Nu när Berts barn börjar bli äldre och mer insatta i sitt i sina sporter är det dags att byta skola, till ett högstadie. Men det finns så många skolor att välja på och Bert vill ha koll på vad som finns så han kan tipsa om de bra skolorna och ta bort de dåliga. Efter flera timmars letande och läsande så finner Bert Ystad Friskola. Han börjar genast kolla vart skolan ligger sedan kollar han upp lite lärare för att se om han känner igen några från sin barndom. Efter att ha studerat några lärare går han snabbt in på de nuvarande elevernas schema och kollar runt lite innan han stänger av och känner att det kan vara något för sina barn. 
+Nu när Berts barn börjar bli äldre och mer insatta i sitt i sina sporter är det dags att byta skola, till ett högstadie. Men det finns så många skolor att välja på och Bert vill ha koll på vad som finns så han kan tipsa om de bra skolorna och ta bort de dåliga. Efter flera timmars letande och läsande så finner Bert Ystad Friskola. Han börjar genast kolla vart skolan ligger, lite allmän information om skolan och vad de själva skriver om skolan sedan kollar han upp lite lärare för att se om han känner igen några från sin barndom. Efter att ha studerat några lärare går han snabbt in på de nuvarande elevernas schema och kollar runt lite innan han stänger av och känner att det kan vara något för sina barn. 
 
 ### Scenarios 5
 
+Det är dags, endast sju månader tills Roger måste byta skola till ett högstadie. Men vad ska Roger välja? Han har fått tips av sin far att kolla in Ystad Friskola. Roger går in på webbsidan och känner direkt att han vill gå där. Snabbt går Roger in på galleriet för att kolla hur skolan ser ut, där hittar han bilder på tidigare Åre resor och hur skolan ser ut. Sedan går han in på elev schemat och kollar snabbt på några klassers scheman, han blir nöjd. 
