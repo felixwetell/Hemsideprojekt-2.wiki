@@ -56,4 +56,4 @@ Klass sidorna ska placeras i ordning och inte blandas med andra sidor som inform
 
 ## Sitemap 
 
-'add picture of sitemap'
+![](Screen Shot 2015-03-12 at 15.51.51.png)
