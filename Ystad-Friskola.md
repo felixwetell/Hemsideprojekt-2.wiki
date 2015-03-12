@@ -18,7 +18,8 @@ Personerna som ska använda webbsidan.
 Här skriver jag upp vilka mål med webbsidan de olika målgrupperna har. 
 
 * Kolla elevschema
-* Kolla klasser
+* Kolla klasser 
+* Titta på inriktningar
 * Kolla matsedel för olika veckor 
 * Läsa om skolan 
 * Hitta till skolan
