@@ -16,4 +16,4 @@ Nu när Berts barn börjar bli äldre och mer insatta i sitt i sina sporter är 
 
 ### Scenarios 5
 
-Det är dags, endast sju månader tills Roger måste byta skola till ett högstadie. Men vad ska Roger välja? Han har fått tips av sin far att kolla in Ystad Friskola. Roger går in på webbsidan och känner direkt att han vill gå där. Snabbt går Roger in på galleriet för att kolla hur skolan ser ut, där hittar han bilder på tidigare Åre resor och hur skolan ser ut. Sedan går han in på elev schemat och kollar snabbt på några klassers scheman, han blir nöjd. 
+Det är dags, endast sju månader tills Roger måste byta skola till ett högstadie. Men vad ska Roger välja? Han har fått tips av sin far att kolla in Ystad Friskola. Roger går in på webbsidan och känner direkt att han vill gå där. Snabbt går Roger in på sidorna för att kolla på hur klasserna är och vad de gör, där hittar han bilder på tidigare saker som klasserna gjort samt klassbilder. Men Roger måste ju välja en inriktning så han går in på den sidan och kollar vilken inriktning han vill gå och sist går han in på elev schemat och kollar snabbt på några klassers scheman, han blir nöjd. 
