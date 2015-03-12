@@ -56,4 +56,4 @@ Klass sidorna ska placeras i ordning och inte blandas med andra sidor som inform
 
 ## Sitemap 
 
-![](Screen Shot 2015-03-12 at 15.51.51.png)
+![Sitemap](https://github.com/itgsod-felix-wetell/Hemsideprojekt-2/blob/master/misc/sitemap.png)
