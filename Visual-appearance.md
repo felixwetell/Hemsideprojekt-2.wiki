@@ -1,6 +1,6 @@
 ## Mockup
 
-'add pictures of mockup'
+**Mockup (etikett med siffra på varje sida):** http://imgur.com/a/8UymA
 
 ## Färgtema 
 
