@@ -57,3 +57,5 @@ e bilder jag kommer använda ska jag använda med avseende på Rule of Thirds!
 ## Sitemap 
 
 ![Sitemap](https://github.com/itgsod-felix-wetell/Hemsideprojekt-2/blob/master/misc/sitemap.png)
+
+Jag har valt att ta bort "Startsida" för att det känns onödigt då endast en liten del av befolkningen i världen är färgblinda, då ska det inte behövas att klicka en extra gång, utan jag placerar en knapp som leder till webbplats med ett färgschema som passar för alla slags färgblinda. 
