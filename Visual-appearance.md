@@ -53,7 +53,7 @@ Klass sidorna ska placeras i ordning och inte blandas med andra sidor som inform
 
 ## Rule of Thirds
 
-e bilder jag kommer använda ska jag använda med avseende på Rule of Thirds!
+De bilder jag kommer använda ska jag använda med avseende på Rule of Thirds!
 
 ## Sitemap 
 
