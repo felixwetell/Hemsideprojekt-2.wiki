@@ -4,7 +4,6 @@
 
 * Bild 1:
 Detta är en sida jag inte är säker på om jag ska ta med eller inte. Där kan man välja mellan färgblind eller inte. 
-
 **Jag har valt att ta bort denna sida!**
 
 * Bild 2:
