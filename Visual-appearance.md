@@ -5,6 +5,8 @@
 * Bild 1:
 Detta är en sida jag inte är säker på om jag ska ta med eller inte. Där kan man välja mellan färgblind eller inte. 
 
+**Jag har valt att ta bort denna sida!**
+
 * Bild 2:
 Denna sida är "hemsidan": Här visas alla nyheter och saker som händer i skolan, men endast bara allmäna saker om skolan. 
 
