@@ -16,7 +16,7 @@ Detta är en av de alla klassers sida. Här skrivs bara relevant information om/
 Om skolan sidan innehåller lite snabb info om skolan, en liten beskrivning och hur man hittar dit. Den innehåller även länkar till sidorna "Personal" och "Inriktningar". 
 
 * Bild 5: 
-Detta är inriktnings sidan, här beskrivs alla inriktningar som eleverna kan gå. *Denna sida har jag gjort om så att det finns en ruta där personen kan välja vad hen vill läsa om för inriktning istället för ett javascript galleri.*
+Detta är inriktnings sidan, här beskrivs alla inriktningar som eleverna kan gå. ***Denna sida har jag gjort om så att det finns en ruta där personen kan välja vad hen vill läsa om för inriktning istället för ett javascript galleri.***
 
 * Bild 6:
 Personal, här hittar man information om all personal på skolan som inkluderar mail och telefon nummer.
