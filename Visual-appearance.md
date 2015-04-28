@@ -26,6 +26,7 @@ Schemat kan väljas mellan klass till klass.
 
 * Bild 8:
 Detta är matsedeln, här kan man byta mellan veckor. 
+***Edit: Denna sida har gjort om för att jag inte fick tag på någon matsedel api. Valde därför att skapa min egen med rutor där det ej går att byta mellan veckor eller någon sådan funktion.*** 
 
 * Bild 9:
 Sista sidan är lov och special dagar.
