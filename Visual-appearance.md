@@ -4,7 +4,7 @@
 
 * Bild 1:
 Detta är en sida jag inte är säker på om jag ska ta med eller inte. Där kan man välja mellan färgblind eller inte. 
-**Jag har valt att ta bort denna sida!**
+**Edit: Jag har valt att ta bort denna sida!**
 
 * Bild 2:
 Denna sida är "hemsidan": Här visas alla nyheter och saker som händer i skolan, men endast bara allmäna saker om skolan. 
@@ -16,7 +16,7 @@ Detta är en av de alla klassers sida. Här skrivs bara relevant information om/
 Om skolan sidan innehåller lite snabb info om skolan, en liten beskrivning och hur man hittar dit. Den innehåller även länkar till sidorna "Personal" och "Inriktningar". 
 
 * Bild 5: 
-Detta är inriktnings sidan, här beskrivs alla inriktningar som eleverna kan gå. ***Denna sida har jag gjort om så att det finns en ruta där personen kan välja vad hen vill läsa om för inriktning istället för ett javascript galleri.***
+Detta är inriktnings sidan, här beskrivs alla inriktningar som eleverna kan gå. **Denna sida har jag gjort om så att det finns en ruta där personen kan välja vad hen vill läsa om för inriktning istället för ett javascript galleri.**
 
 * Bild 6:
 Personal, här hittar man information om all personal på skolan som inkluderar mail och telefon nummer.
@@ -26,7 +26,7 @@ Schemat kan väljas mellan klass till klass.
 
 * Bild 8:
 Detta är matsedeln, här kan man byta mellan veckor. 
-***Edit: Denna sida har gjort om för att jag inte fick tag på någon matsedel api. Valde därför att skapa min egen med rutor där det ej går att byta mellan veckor eller någon sådan funktion.*** 
+**Edit: Denna sida har gjort om för att jag inte fick tag på någon matsedel api. Valde därför att skapa min egen med rutor där det ej går att byta mellan veckor eller någon sådan funktion.** 
 
 * Bild 9:
 Sista sidan är lov och special dagar.
